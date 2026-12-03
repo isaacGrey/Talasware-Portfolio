@@ -8,7 +8,7 @@ import Team from './sections/Team.jsx';
 import { brand, navigation, projects, showTeamSection } from './data/portfolio.js';
 import { usePortfolioScroll } from './hooks/usePortfolioUI.js';
 
-const logo = import.meta.env.BASE_URL + 'brand/stratify-logo.webp';
+const logo = import.meta.env.BASE_URL + 'brand/talasware-icon.svg';
 const services = [
   {
     icon: Boxes, color: 'teal', title: 'Custom business systems',
@@ -33,9 +33,9 @@ const steps = [
 
 function Brand() {
   return (
-    <a className="brand-lockup" href="#home" aria-label="Stratify Solutions home">
+    <a className="brand-lockup" href="#home" aria-label="Talasware home">
       <span className="brand-mark" aria-hidden="true"><img src={logo} alt="" /></span>
-      <span className="brand-copy"><strong>Stratify Solutions</strong><small>Business software</small></span>
+      <span className="brand-copy"><strong>Talasware</strong><small>Business software</small></span>
     </a>
   );
 }
@@ -90,7 +90,7 @@ export default function App() {
           </a>)}
         </div>
         <div className="sidebar-bottom">
-          <small>© {new Date().getFullYear()} Stratify Solutions</small>
+          <small>© {new Date().getFullYear()} Talasware</small>
         </div>
       </aside>
 
@@ -131,10 +131,10 @@ export default function App() {
           <section className="hero-section" id="home" aria-labelledby="hero-title">
             <div className="hero-grid">
               <div className="hero-copy" data-reveal>
-                <div className="hero-symbol"><img src={logo} alt="Stratify Solutions logo" width="144" height="144" fetchPriority="high" /></div>
+                <div className="hero-symbol"><img src={logo} alt="Talasware logo" width="144" height="144" fetchPriority="high" /></div>
                 <p className="eyebrow hero-eyebrow"><CircleDot size={12} aria-hidden="true" /> Business software, built around you</p>
                 <h1 id="hero-title" tabIndex={-1}>Better systems.<br /><em>Smoother work.</em></h1>
-                <p className="hero-description">Stratify Solutions builds custom software that connects your tools, simplifies everyday workflows, and gives your team a clearer view of operations.</p>
+                <p className="hero-description">Talasware builds custom software that connects your tools, simplifies everyday workflows, and gives your team a clearer view of operations.</p>
                 <div className="hero-stats" aria-label="What we offer">
                   <div><strong>Custom applications</strong><span>Designed for your workflow</span></div>
                   <div><strong>Automation</strong><span>Fewer repetitive tasks</span></div>
@@ -189,7 +189,7 @@ export default function App() {
               </div>
               <div className="contact-links" aria-label="Contact options">
                 <a href={'mailto:' + brand.email}><Mail size={17} aria-hidden="true" />{brand.email}</a>
-                <a href={brand.phoneHref}><Phone size={17} aria-hidden="true" />{brand.phone}</a>
+                {brand.phones.map(({ label, href }) => <a key={href} href={href}><Phone size={17} aria-hidden="true" />{label}</a>)}
                 <a href={brand.facebook} target="_blank" rel="noreferrer"><Facebook size={17} aria-hidden="true" />Facebook <ArrowUpRight size={14} /></a>
               </div>
             </div>

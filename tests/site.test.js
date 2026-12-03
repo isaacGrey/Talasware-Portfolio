@@ -73,3 +73,21 @@ test('AccountingSuite demo link and credentials are shown on its project details
   assert.match(modal, /project\.demoCredentials\.username/);
   assert.match(modal, /project\.demoCredentials\.password/);
 });
+
+
+test('Talasware branding and contact details are consistent', () => {
+  const app = read('src/App.jsx');
+  const html = read('index.html');
+  assert.match(app, /Talasware home/);
+  assert.match(app, /brand\/talasware-icon\.svg/);
+  assert.match(html, /<title>Talasware \| Custom business systems<\/title>/);
+  assert.match(html, /brand\/talasware-icon\.svg/);
+  assert.ok(existsSync(join(root, 'public/brand/talasware-icon.svg')));
+  assert.match(catalog, /talasware@gmail\.com/);
+  assert.match(catalog, /09244461204/);
+  assert.match(catalog, /09555326291/);
+  assert.match(catalog, /tel:\+639244461204/);
+  assert.match(catalog, /tel:\+639555326291/);
+  assert.match(app, /brand\.phones\.map/);
+  assert.doesNotMatch(app + html, /Stratify Solutions/);
+});

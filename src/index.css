@@ -213,7 +213,7 @@ h1, h2, h3, p { margin: 0; }
   .js-reveal-enabled [data-reveal] { opacity: 1; transform: none; }
 }
 
-/* Compact Stratify design refinements. */
+/* Compact Talasware design refinements. */
 html { scroll-padding-top: 24px; }
 body {
   font-size: 13px;
@@ -402,3 +402,10 @@ body {
   .team-card { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; padding: 9px; }
   .team-photo { width: 78px; height: 78px; }
 }
+
+/* Talasware identity: compact, high-contrast and consistent with the existing layout. */
+:root { --teal: #0099a9; --accent: #101010; }
+.scroll-progress span { background: linear-gradient(90deg, #0a2633, #0099a9); }
+.brand-copy strong { font-size: 16px; font-weight: 750; letter-spacing: -.045em; }
+.hero-symbol img { object-fit: contain; }
+.contact-links a:hover { color: #007781; }

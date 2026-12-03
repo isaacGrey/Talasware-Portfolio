@@ -1,6 +1,6 @@
-# Stratify Solutions
+# Talasware
 
-Company portfolio featuring interactive software demos (StratifyPOS, Her Opportunity Portal, Al-PALMS, Getfoodie.online, and HariNgTari) and the live JuanCast fan-voting platform.
+Company portfolio featuring interactive software demos (point-of-sale system, Her Opportunity Portal, Al-PALMS, Getfoodie.online, and HariNgTari) and the live JuanCast fan-voting platform.
 
 Requires Node.js 20.19+ or 22.12+ and npm.
 
@@ -9,7 +9,7 @@ Requires Node.js 20.19+ or 22.12+ and npm.
 - `npm run build` creates a static site in `dist/`.
 - `npm run preview` serves the production build locally.
 
-Edit the project catalog and inquiry address in `src/data/portfolio.js`. Project screenshots and the supplied Stratify logo are in `public/`.
+Edit the project catalog and contact information in `src/data/portfolio.js`. Project screenshots and the Talasware logo are in `public/`.
 
 ## Quality checks
 

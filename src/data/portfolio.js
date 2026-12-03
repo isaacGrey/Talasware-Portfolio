@@ -1,9 +1,11 @@
 import { BriefcaseBusiness, Cable, House, Mail, Users, Workflow } from 'lucide-react';
 
 export const brand = {
-  email: 'reach.stratify@gmail.com',
-  phone: '+63 960 0283 349',
-  phoneHref: 'tel:+639600283349',
+  email: 'talasware@gmail.com',
+  phones: [
+    { label: '09244461204', href: 'tel:+639244461204' },
+    { label: '09555326291', href: 'tel:+639555326291' },
+  ],
   facebook: 'https://www.facebook.com/share/1Q218BfuWr/?mibextid=wwXIfr',
 };
 
@@ -87,7 +89,7 @@ export const projects = [
   },
   {
     number: "1",
-    title: "StratifyPOS",
+    title: "Point-of-sale system",
     type: "POINT OF SALE",
     description: "Interactive café point-of-sale demo with sample orders, menu management, inventory tracking, and sales reporting.",
     icon: "wallet",
@@ -101,17 +103,17 @@ export const projects = [
     screenshots: [
       {
         src: "/projects/stratify-pos/point-of-sale.webp",
-        alt: "StratifyPOS checkout workspace with a café menu and order panel",
+        alt: "Point-of-sale checkout workspace with a café menu and order panel",
         caption: "Point-of-sale workspace"
       },
       {
         src: "/projects/stratify-pos/business-dashboard.webp",
-        alt: "StratifyPOS dashboard with simulated sales and recent transactions",
+        alt: "Point-of-sale dashboard with simulated sales and recent transactions",
         caption: "Business dashboard"
       },
       {
         src: "/projects/stratify-pos/inventory.webp",
-        alt: "StratifyPOS inventory workspace with stock levels and reorder alerts",
+        alt: "Point-of-sale inventory workspace with stock levels and reorder alerts",
         caption: "Inventory management"
       }
     ],
