@@ -15,12 +15,11 @@ test('every referenced local project image exists', () => {
   for (const asset of paths) assert.ok(existsSync(join(root, 'public', asset.slice(1))), `Missing: ${asset}`);
 });
 
-test('project identifiers are unique and JuanCast has website and Google Play links', () => {
+test('project identifiers are unique and JuanCast is not listed', () => {
   const numbers = [...catalog.matchAll(/number: ["'](\d+)["']/g)].map((match) => match[1]);
-  assert.equal(numbers.length, 8);
+  assert.equal(numbers.length, 7);
   assert.equal(new Set(numbers).size, numbers.length);
-  assert.match(catalog, /href: "https:\/\/juancast\.ph\/"/);
-  assert.match(catalog, /playStoreHref: "https:\/\/play\.google\.com\/store\/apps\/details\?id=/);
+  assert.doesNotMatch(catalog, /juancast/i);
 });
 
 test('every team member photo exists', () => {

@@ -1,6 +1,6 @@
 # Talasware
 
-Company portfolio featuring interactive software demos (point-of-sale system, Her Opportunity Portal, Al-PALMS, Getfoodie.online, and HariNgTari) and the live JuanCast fan-voting platform.
+Company portfolio featuring interactive software demos (point-of-sale system, Her Opportunity Portal, Al-PALMS, Getfoodie.online, and HariNgTari) and professional work involving AccountingSuite and AutoCount.
 
 Requires Node.js 20.19+ or 22.12+ and npm.
 
